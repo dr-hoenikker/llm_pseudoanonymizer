@@ -84,8 +84,8 @@ def _get_pipeline() -> PseudonymizationPipeline:
 app = FastAPI(title="LLM Pseudoanonymizer API", version="0.1.0")
 
 
-@app.get("/healthz")
-def healthz() -> dict:
+@app.get("/health")
+def health() -> dict:
     return {"status": "ok"}
 
 

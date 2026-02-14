@@ -44,7 +44,7 @@ uvicorn llm_pseudoanonymizer.api:app --host 0.0.0.0 --port 8000
 Health check:
 
 ```bash
-curl http://localhost:8000/healthz
+curl http://localhost:8000/health
 ```
 
 ## Docker deployment
