@@ -1,0 +1,9 @@
+{
+  "llm_model": "gpt-oss-20b",
+  "base_url": "http://localhost:1234",
+  "api_key": "",
+  "entity_config_path": "./config.json",
+  "timeout_s": 100.0
+}
+
+

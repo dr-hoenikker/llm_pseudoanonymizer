@@ -1,0 +1,85 @@
+{
+  "entities": [
+    {
+      "type": "PERSON",
+      "description": "Full names of people",
+      "examples": ["Mario Rossi", "Giovanni Bianchi", "Maria Verdi"]
+    },
+    {
+      "type": "EMAIL_ADDRESS",
+      "description": "Email addresses",
+      "examples": ["mario.rossi@esempio.it", "giovanni@example.com"]
+    },
+    {
+      "type": "PHONE",
+      "description": "Phone numbers",
+      "examples": ["+39 02 1234 5678", "333-1234567"]
+    },
+    {
+      "type": "ADDRESS",
+      "description": "Physical addresses",
+      "examples": ["Via Roma 45, Milano", "Piazza Duomo 1, Firenze"]
+    },
+    {
+      "type": "IT_FISCAL_CODE",
+      "description": "Italian fiscal code (codice fiscale, CF / P.IVA)",
+      "examples": ["00177240280"]
+    },
+    {
+      "type": "CREDIT_CARD",
+      "description": "Credit card numbers",
+      "examples": ["4532-1234-5678-9010", "5555-5555-5555-4444"]
+    },
+    {
+      "type": "IBAN",
+      "description": "Bank account numbers (IBAN)",
+      "examples": ["IT60X0542811101000000123456", "IT02L0300203280294126222222"]
+    },
+    {
+      "type": "DATE_OF_BIRTH",
+      "description": "Dates of birth",
+      "examples": ["01/01/1980", "15-03-1990", "1985-12-25"]
+    },
+    {
+      "type": "PLACE_OF_BIRTH",
+      "description": "Places of birth",
+      "examples": ["Milano", "Roma", "Napoli"]
+    },
+    {
+      "type": "PHONE_NUMBER",
+      "description": "Italian phone numbers Rome Landline: +39 06 XXXXXXX, Milan Landline: +39 02 XXXXXXX, Mobile: +39 3XX XXXXXXX ",
+      "examples": ["+39 02 7216 1", "+39 06 1234 5678", "+39 333 1234567"]
+    },
+    {
+      "type": "FAX_NUMBER",
+      "description": "Fax numbers Format: +39 0X XXXXXXXX",
+      "examples": ["+39 02 2216 5000"]
+    },
+    {
+      "type": "WEBSITE_URL",
+      "description": "Website URLs",
+      "examples": ["https://www.example.com", "https://www.example.it", "example.com"]
+    },
+    {
+      "type": "SOCIAL_SECURITY_NUMBER",
+      "description": "Social security numbers",
+      "examples": ["MRTMTT91D08F205J", "BNCGNN70B15L219T"]
+    },
+    {
+      "type": "VEHICLE_PLATE",
+      "description": "Vehicle plate numbers (targa)",
+      "examples": ["GM631ZS"]
+    },
+    {
+      "type": "VEHICLE_MODEL",
+      "description": "Vehicle model names",
+      "examples": ["MERCEDES EQA 250 PREMIUM PRO"]
+    },
+    {
+      "type": "COMPANY_NAME",
+      "description": "Company names, Ragione sociale, Denominazione sociale",
+      "examples": ["DITTA VALCOM'S S.P.A."]
+    }
+  ]
+}
+

@@ -1,0 +1,20 @@
+services:
+  pseudoanonymizer-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: it-llm-pseudoanonymizer:latest
+    container_name: pseudoanonymizer-api
+    environment:
+      CONFIG_SOURCE: env
+      LLM_MODEL: ${LLM_MODEL:-gpt-oss-20b}
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://host.docker.internal:1234}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      ENTITY_CONFIG_PATH: ${ENTITY_CONFIG_PATH:-/app/config.json}
+      LLM_TIMEOUT_S: ${LLM_TIMEOUT_S:-100}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    restart: unless-stopped
+
+
